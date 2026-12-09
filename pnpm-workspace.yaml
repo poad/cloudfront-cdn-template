@@ -8,8 +8,8 @@ allowBuilds:
 minimumReleaseAge: 10080 # 7 days in minutes
 
 minimumReleaseAgeExclude:
-  - pnpm@12.26.0
-  - node@26.14.0
+  - pnpm@12.28.0
+  - node@26.15.0
 
 overrides:
   semver: '>=7'
