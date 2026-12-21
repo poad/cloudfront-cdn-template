@@ -22,7 +22,7 @@
     "aws-cdk": "^2.1150.0",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2",
     "vite": "^8.4.2",
     "vitest": "^5.1.2"
@@ -35,7 +35,7 @@
     },
     "runtime": {
       "name": "node",
-      "version": "^26.15.0",
+      "version": "^26.15.1",
       "onFail": "download"
     }
   },
