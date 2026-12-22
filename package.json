@@ -20,8 +20,8 @@
   "devDependencies": {
     "@types/node": "^26.6.12",
     "aws-cdk": "^2.1150.0",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "tsx": "^4.23.16",
     "typescript": "^7.0.2",
     "vite": "^8.4.3",
